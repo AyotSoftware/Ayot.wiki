@@ -1,4 +1,4 @@
-My home (a converted barn) has electric heating, which is either too hot or too cold, so I very much wanted to add some proper controls. I found the Sonoff widgets and reflashed them with [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) so that they were no longer on dependent on the Internet.
+My home (a converted barn) has electric heating, which is either too hot or too cold, so I very much wanted to add some proper controls. I found the [Sonoff](https://www.itead.cc/smart-home.html) widgets and reflashed them with [Sonoff-Tasmota](https://github.com/arendst/Sonoff-Tasmota) so that they talked MQTT and were no longer on dependent on the Internet.
 
 Then I needed a controller. I envisaged something in which you can connected high level devices together eg a temperature sensor and radiator controllers to a heating controller, and the devices to a data logger and the UI.  The UI would feature useful high level controls such as multi-state indicator lamps, and you can build up more complex controls from simpler ones.  There would be multiple pages in the controller UI, leading to multiple devices, system setup, graphs etc.
 
